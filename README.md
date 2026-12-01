@@ -4,7 +4,7 @@
 
 💡 Passionate about building intelligent systems that combine **AI, LLMs, RAG, Agentic AI, Machine Learning, Cloud, and Full-Stack Development** to solve real-world problems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-15121e?style=for-the-badge&logo=netlify&logoColor=59e7c5)](https://ankush-yadav.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-15121e?style=for-the-badge&logo=netlify&logoColor=59e7c5)](https://main.d1shs9ek230fsj.amplifyapp.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankush-yadav48)
 [![Email](https://img.shields.io/badge/Email-15121e?style=for-the-badge&logo=gmail&logoColor=ff796d)](mailto:ay3068756@gmail.com)
 
@@ -50,56 +50,73 @@ Building production-ready AI applications that are scalable, reliable, and solve
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Platane contribution snake animation"/>
 </p>
 
-## Flagship
-
-<div align="center"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/section-01.svg" width="100%" alt="Flagship"/></div>
-
-### Relay · Offline-First Payment Network Simulator
-
-<a href="https://relay-offline-payment-demo.onrender.com/"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/flagship-relay.svg?v=2" width="100%" alt="Relay payment flow from offline queue through encrypted mesh to the simulated ledger"/></a>
-
-*Java 17 · Spring Boot · JavaScript · H2 · IndexedDB*
-
-Built a UPI-style payment simulator that queues transfers offline and syncs them on reconnect. Used AES-GCM and RSA-OAEP to encrypt payment packets, plus idempotency keys, freshness checks, and transactional ledger updates to handle duplicate and concurrent arrivals.
-
-<a href="https://relay-offline-payment-demo.onrender.com/">Live demo</a> · <a href="https://github.com/ankush-48/relay-offline-payment-demo">Source code</a>
-
-<img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/relay-architecture.svg?v=2" width="100%" alt="Animated simulation of Relay’s payment flow from offline queue to encryption, mesh forwarding, bridge validation, and ledger confirmation"/>
-
-[Live dashboard](https://relay-offline-payment-demo.onrender.com/#/dashboard) · [Try a payment](https://relay-offline-payment-demo.onrender.com/#/dashboard/send) · [Live network monitor](https://relay-offline-payment-demo.onrender.com/#/dashboard/system)
-
-#### Relay in action
-
-<div align="center">
-<a href="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-lifecycle.png"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-lifecycle.png" width="49%" alt="Offline payment request lifecycle"/></a> <a href="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-dashboard.png"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-dashboard.png" width="49%" alt="Guest dashboard and simulated ledger"/></a>
-<br/>
-<a href="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-send.png"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-send.png" width="49%" alt="Simulated payment form"/></a> <a href="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-network.png"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/projects/relay-network.png" width="49%" alt="Network monitor and simulated mesh topology"/></a>
-</div>
-
-## Selected Work
+## Flagship Projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://k7v3m9q2-five.vercel.app"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/project-wind-preview.svg" width="100%" alt="Wind Vintage, UK wind forecast accuracy dashboard. Screenshot shows actual versus forecast generation. Analyzed 20,700+ records with forecast error, bias, and coverage metrics."/></a><br/>
-<a href="https://k7v3m9q2-five.vercel.app">Live dashboard</a> · <a href="https://github.com/ankush-48/k7v3m9q2">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ankush-48/AI-Multi-Agent-Social-Debate-System"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/project-debate.svg" width="100%" alt="Multi-Agent Debate — An LLM debate system with memory. Debate prompt, then LangGraph routing, then FAISS-backed memory. 5+ LLM personas."/></a><br/>
-<a href="https://github.com/ankush-48/AI-Multi-Agent-Social-Debate-System">Code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ankush-48/ai-project-health-reporting-agent"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/project-analytics.svg" width="100%" alt="Enterprise RAG — Structured project health analytics. Project records, then Retrieval + LLM, then Pydantic validation. 50+ profiles processed concurrently."/></a><br/>
-<a href="https://github.com/ankush-48/ai-project-health-reporting-agent">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ankush-48/Containerized-Flask-REST-API-with-Kubernetes-MongoDB"><img src="https://raw.githubusercontent.com/ankush-48/ankush-48/main/assets/project-eks.svg" width="100%" alt="Flask on AWS EKS — Containerized API with persistent storage. HTTP requests, then Flask replicas, then MongoDB + EBS. Autoscaling from 2 to 5 pods."/></a><br/>
-<a href="https://github.com/ankush-48/Containerized-Flask-REST-API-with-Kubernetes-MongoDB">Code</a>
-</td>
-</tr>
+<tr><td>
+
+### NexusFlow · Collaboration Workspace
+
+<a href="https://ankush-48.github.io/NexusFlow/"><img src="assets/flagship-nexusflow-preview.gif" width="100%" alt="NexusFlow preview cycling through project planning, team messaging and workflow automation" /></a>
+
+**Plan projects. Connect teams. Automate workflows.**
+
+A multi-tenant workspace bringing project boards, lists and timelines together with team conversations and event-driven workflows. Next.js provides the interface; Spring Boot and NestJS services connect identity, workspace policy, messaging and background processing to PostgreSQL, Kafka and Redis.
+
+**Explore:** project planning, messages and workflows. The public preview uses sample data and saves edits in your browser; the distributed backend is documented for local setup and verification.
+
+**Stack:** Next.js · TypeScript · Spring Boot · NestJS · PostgreSQL · Kafka · Redis · Socket.IO
+
+[Open preview](https://ankush-48.github.io/NexusFlow/) · [Repository](https://github.com/ankush-48/NexusFlow)
+
+---
+
+### Relay · Offline-First Payment Simulator
+
+<a href="https://relay-offline-payment-demo.onrender.com/"><img src="assets/flagship-relay-preview.gif" width="100%" alt="Relay preview cycling through its dashboard, simulated payment form and network monitor" /></a>
+
+**Queue offline. Encrypt packets. Synchronize on reconnect.**
+
+A payment-system learning project that demonstrates how requests can survive interrupted connectivity. The browser queues requests in IndexedDB and encrypts packets with AES-GCM and RSA-OAEP. Spring Boot validates incoming requests and applies simulated ledger updates, with idempotency and freshness checks for duplicate or delayed arrivals.
+
+**Explore:** a guest dashboard, simulated payment flow and virtual network monitor. Each guest receives a separate temporary workspace. This is a software simulation: no real money, banking connection or physical device mesh is involved.
+
+**Stack:** Java 17 · Spring Boot · JavaScript · IndexedDB · H2 · Docker
+
+[Open demo](https://relay-offline-payment-demo.onrender.com/) · [Repository](https://github.com/ankush-48/relay-offline-payment-demo)
+
+</td></tr>
 </table>
+
+*The previews cycle automatically. GitHub README rendering does not support custom hover-triggered galleries. Click a preview to explore the project.*
+
+## Other Projects & Repositories
+
+| Project | Repository | Functionality |
+| --- | --- | --- |
+| GitHub Repository Searcher | [Source](https://github.com/ankush-48/github-repository-searcher) | Search GitHub repositories; persist snapshots in PostgreSQL; filter, sort and paginate saved results; explore endpoints through Swagger UI. |
+| Jumping Ball Runner | [Source](https://github.com/ankush-48/Jumping-Ball-Runner-game-) | Browser game with variable-height jumping, obstacle avoidance, increasing difficulty, pause/resume, sound controls and locally saved high scores. |
+| NovaCart AI | [Source](https://github.com/ankush-48/mern-ai-ecommerce) | Product browsing and filtering, AI-assisted search/recommendations, cart, wishlist, account flows, admin product/order management and simulated checkout. |
+| Flask + MongoDB on Kubernetes | [Source](https://github.com/ankush-48/Containerized-Flask-REST-API-with-Kubernetes-MongoDB) | Containerized REST API, MongoDB StatefulSet, persistent volumes, Secrets, service discovery, replica deployment and horizontal autoscaling; documented with Minikube. |
+| Capstone · Wix/Astro starter | [Source](https://github.com/ankush-48/capstone) | Astro/React/TypeScript starter documenting Wix integration, member authentication, CMS integration, responsive UI components and a testing setup. |
+| Fear & Greed vs. Profit | [Source](https://github.com/ankush-48/Fear-Greed-vs-Profit-A-Behavioral-Analysis-of-Crypto-Trading) | Join Hyperliquid trading data with sentiment indices; compare profitability, volume, participation and risk across sentiment regimes; publish notebooks, charts and a report. |
+| AI Project Health Reporting Agent | [Source](https://github.com/ankush-48/ai-project-health-reporting-agent) | Assess enterprise project JSON using Red–Amber–Green scoring; generate risk explanations and executive reports; validate output with Pydantic and schedule reassessment. |
+| Image Caption Generator | [Source](https://github.com/ankush-48/image-captioning-MODEL) | Upload and preview images in Flask; extract DenseNet201 features; generate captions using an LSTM decoder and tokenizer; browse seven committed sample inputs. |
+| EduChain MCP Server | [Source](https://github.com/ankush-48/educhain-mcp-server) | Expose educational content generation through MCP: multiple-choice questions, lesson plans and flashcards. |
+| AI Multi-Agent Social Debate System | [Source](https://github.com/ankush-48/AI-Multi-Agent-Social-Debate-System) | Route posts to AI personas using semantic similarity; orchestrate research and replies with LangGraph; retrieve FAISS-backed conversation context and validate structured output. |
+| Portfolio · earlier implementation | [Source](https://github.com/ankush-48/portfolio) | Personal portfolio code and built website assets, including résumé documents and a web application deployment output. |
+| Front-End Designs | [Source](https://github.com/ankush-48/FRONT-END-DESIGNS) | Standalone HTML interface experiments for video-streaming and restaurant pages. |
+| CampusCompass | [Source](https://github.com/ankush-48/college-discovery-platform) | College search, server-side filters and pagination, detail pages, side-by-side comparisons and rank-based admission prediction using seeded cutoff data. |
+| Wind Vintage | [Source](https://github.com/ankush-48/k7v3m9q2) | Compare Elexon wind forecasts with actual generation; inspect forecast vintages, error, bias and data coverage; explore delivery intervals and export CSV. |
+| IPL Score Predictor | [Source](https://github.com/ankush-48/IPL-SCORE-PREDICTOR) | Notebook-based first-innings score prediction using match context such as ground, batter and bowler. |
+| Stock Market Data Pipeline | [Source](https://github.com/ankush-48/airflow-stock-market-pipeline) | Fetch Alpha Vantage quotes, validate and transform responses, store records in PostgreSQL, and schedule hourly ingestion with Airflow retries and Docker Compose. |
+| Binance Futures Testnet Bot | [Source](https://github.com/ankush-48/binance-testnet-trading-bot) | CLI for testnet market and limit orders, buy/sell inputs, validation, logging and error handling; uses testnet funds. |
+| Capstone Project · empty repository | [Source](https://github.com/ankush-48/Capstone-project) | Repository currently empty; no implemented functionality is available to inspect. |
+| CarDekho Scraper & Analyzer | [Source](https://github.com/ankush-48/WEB-SCRAPPING-PROJECT) | Parse used-car listings, structure attributes into Pandas data, export CSV and explore results with Seaborn visualizations. |
+| AI / ML Lab Notebooks | [Source](https://github.com/ankush-48/AI-ML) | Collection of AI/ML lab notebooks for coursework and experiments; individual notebook implementations are available in the repository. |
+
+Descriptions summarize the public repositories; starter, sample-data and testnet scopes are identified above.
+
 
 ## Achievements
 
